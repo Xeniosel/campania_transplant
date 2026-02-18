@@ -31,6 +31,8 @@ streamlit run app.py
 
 Open the URL shown (e.g. `http://localhost:8501`). Change any slider—the dashboard and all figures update immediately (no Apply button).
 
+**Deploy on Streamlit Community Cloud:** Connect your [GitHub repo](https://github.com/Xeniosel/campania_transplant) in [Streamlit Cloud](https://share.streamlit.io/). Use branch `main`, main file path `app.py`. The repo includes `requirements.txt` and `packages.txt` (for Graphviz).
+
 ---
 
 ## 📊 What the app does
